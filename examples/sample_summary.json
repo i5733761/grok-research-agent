@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "title": "Sparse Attention for Long-Context Retrieval",
+    "problem": "This paper addresses that cost for document-level retrieval, where most tokens are irrelevant to the query.",
+    "method": "We propose a sparsely gated attention block that selects a fixed number of key spans per query before the attention softmax.",
+    "findings": [
+      "Results show that recall@10 improves by 4.1 points on long-document benchmarks while inference memory falls to 38% of the dense baseline.",
+      "We also find that the gate transfers to a smaller reranker with a 1.9 point drop in recall."
+    ],
+    "limitations": [
+      "A limitation is that we only evaluated on English documents, and the gate's stability was not tested for inputs longer than 32k tokens."
+    ],
+    "future_work": [
+      "In future work we plan to extend the gating to multilingual corpora and to measure latency on mobile hardware."
+    ],
+    "key_terms": [
+      "Attention",
+      "document",
+      "gate",
+      "Long",
+      "query",
+      "Retrieval",
+      "block",
+      "Context",
+      "recall",
+      "spans"
+    ],
+    "confidence": "low",
+    "notes": "Heuristic mode: fields were selected by cue phrase, not written by a model. Set XAI_API_KEY and drop --offline for a model summary."
+  },
+  "meta": {
+    "mode": "offline",
+    "model": null,
+    "chunks": 1,
+    "chunk_chars": 3500,
+    "truncated": false,
+    "chars": 1147
+  }
+}

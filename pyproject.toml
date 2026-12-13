@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-research-agent"
+version = "0.1.0"
+description = "Structured paper and note summarisation for the xAI Grok API, with a dependency-free offline mode"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["llm", "agents", "summarisation", "research", "grok", "xai"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+api = ["openai>=1.40"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+gra = "grok_research_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
